@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04151d" />
+    <title>Dusk Temple</title>
+    <link rel="icon" href="./art/emerald.webp" />
+    <style>
+      body {
+        margin: 0;
+        background: #02121b;
+        color: white;
+      }
+      #loading {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 25px;
+        background: radial-gradient(ellipse, #0c4652, #03171e 60%, #000910);
+        z-index: 10;
+      }
+      #loading strong {
+        font:
+          900 clamp(24px, 6vw, 78px) Georgia,
+          serif;
+        color: #ffdd86;
+        letter-spacing: 0.08em;
+        text-shadow: 0 4px 3px #642605;
+      }
+      #loading progress {
+        accent-color: #21e8d0;
+        width: 65%;
+        height: 7px;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DeuBYBhY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cn1uFMW3.css">
+  </head>
+  <body>
+    <div id="loading"><strong>DUSK TEMPLE</strong><progress max="1"></progress></div>
+    <main id="game">
+      <div id="scene"></div>
+      <div id="hud"></div>
+      <div id="message" role="status"></div>
+    </main>
+    <script src="./html-ui/1.0.25/ui.js"></script>
+  </body>
+</html>
